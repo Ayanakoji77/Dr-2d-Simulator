@@ -1,12 +1,12 @@
 # Prerequisites
 *.d
-
+*build/
 # Compiled Object files
 *.slo
 *.lo
 *.o
 *.obj
-
+*.cache/
 # Precompiled Headers
 *.gch
 *.pch
@@ -21,6 +21,7 @@
 *.so
 *.dylib
 *.dll
+
 
 # Fortran module files
 *.mod

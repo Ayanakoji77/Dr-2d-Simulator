@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/build",
+  "command": "/usr/lib64/ccache/c++  -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/include -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/imgui -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/rlImGui -std=gnu++17 -I/usr/local/include -o CMakeFiles/PhysicsSandbox.dir/src/main.cpp.o -c /home/sbehera/Desktop/c++_project/Dr-2d-Simulator/src/main.cpp",
+  "file": "/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/src/main.cpp",
+  "output": "CMakeFiles/PhysicsSandbox.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/build",
+  "command": "/usr/lib64/ccache/c++  -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/include -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/imgui -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/rlImGui -std=gnu++17 -I/usr/local/include -o CMakeFiles/PhysicsSandbox.dir/vendor/imgui/imgui.cpp.o -c /home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/imgui/imgui.cpp",
+  "file": "/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/imgui/imgui.cpp",
+  "output": "CMakeFiles/PhysicsSandbox.dir/vendor/imgui/imgui.cpp.o"
+},
+{
+  "directory": "/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/build",
+  "command": "/usr/lib64/ccache/c++  -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/include -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/imgui -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/rlImGui -std=gnu++17 -I/usr/local/include -o CMakeFiles/PhysicsSandbox.dir/vendor/imgui/imgui_draw.cpp.o -c /home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/imgui/imgui_draw.cpp",
+  "file": "/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/imgui/imgui_draw.cpp",
+  "output": "CMakeFiles/PhysicsSandbox.dir/vendor/imgui/imgui_draw.cpp.o"
+},
+{
+  "directory": "/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/build",
+  "command": "/usr/lib64/ccache/c++  -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/include -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/imgui -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/rlImGui -std=gnu++17 -I/usr/local/include -o CMakeFiles/PhysicsSandbox.dir/vendor/imgui/imgui_tables.cpp.o -c /home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/imgui/imgui_tables.cpp",
+  "file": "/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/imgui/imgui_tables.cpp",
+  "output": "CMakeFiles/PhysicsSandbox.dir/vendor/imgui/imgui_tables.cpp.o"
+},
+{
+  "directory": "/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/build",
+  "command": "/usr/lib64/ccache/c++  -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/include -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/imgui -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/rlImGui -std=gnu++17 -I/usr/local/include -o CMakeFiles/PhysicsSandbox.dir/vendor/imgui/imgui_widgets.cpp.o -c /home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/imgui/imgui_widgets.cpp",
+  "file": "/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/imgui/imgui_widgets.cpp",
+  "output": "CMakeFiles/PhysicsSandbox.dir/vendor/imgui/imgui_widgets.cpp.o"
+},
+{
+  "directory": "/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/build",
+  "command": "/usr/lib64/ccache/c++  -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/include -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/imgui -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/rlImGui -std=gnu++17 -I/usr/local/include -o CMakeFiles/PhysicsSandbox.dir/vendor/imgui/imgui_demo.cpp.o -c /home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/imgui/imgui_demo.cpp",
+  "file": "/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/imgui/imgui_demo.cpp",
+  "output": "CMakeFiles/PhysicsSandbox.dir/vendor/imgui/imgui_demo.cpp.o"
+},
+{
+  "directory": "/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/build",
+  "command": "/usr/lib64/ccache/c++  -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/include -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/imgui -I/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/rlImGui -std=gnu++17 -I/usr/local/include -o CMakeFiles/PhysicsSandbox.dir/vendor/rlImGui/rlImGui.cpp.o -c /home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/rlImGui/rlImGui.cpp",
+  "file": "/home/sbehera/Desktop/c++_project/Dr-2d-Simulator/vendor/rlImGui/rlImGui.cpp",
+  "output": "CMakeFiles/PhysicsSandbox.dir/vendor/rlImGui/rlImGui.cpp.o"
+}
+]
